@@ -1,0 +1,17 @@
+dataset/*
+models/*
+
+__pycache__/
+*.py[cod]
+*.pyo
+
+venv/
+.venv/
+env/
+
+.vscode/
+
+*.log
+
+.DS_Store
+Thumbs.db
